@@ -1,4 +1,4 @@
-# 🖼 Image Stitching / Panorama using SIFT
+## 🖼 Image Stitching / Panorama using SIFT
 
 ## Final Project – Mata Kuliah Visi Komputer
 
@@ -14,8 +14,9 @@ Tujuan proyek ini adalah memahami dan mengimplementasikan konsep:
 
 ---
 
-# 📂 Struktur Project
+## 📂 Struktur Project
 
+```
 UAS_SIFT/
 ├─ code/
 │ ├─ keypoints.py
@@ -32,12 +33,13 @@ UAS_SIFT/
 │ └─ DoG.png
 ├─ requirements.txt
 └─ README.md
+```
 
 ---
 
-# 🧠 Konsep Teori yang Digunakan
+## 🧠 Konsep Teori yang Digunakan
 
-## 1️⃣ Scale-Invariant Feature Transform (SIFT)
+### 1️⃣ Scale-Invariant Feature Transform (SIFT)
 
 SIFT adalah algoritma untuk mendeteksi dan mendeskripsikan fitur lokal pada citra.  
 Algoritma ini bersifat invariant terhadap:
@@ -53,7 +55,7 @@ SIFT menghasilkan:
 
 ---
 
-## 2️⃣ Lowe Ratio Test
+### 2️⃣ Lowe Ratio Test
 
 Digunakan untuk mengurangi false matches pada proses feature matching.  
 Match diterima jika:
@@ -62,7 +64,7 @@ distance(m1) < ratio × distance(m2)
 
 ---
 
-## 3️⃣ Homography dan RANSAC
+### 3️⃣ Homography dan RANSAC
 
 Homography digunakan untuk menghitung transformasi perspektif antar dua citra.
 
@@ -73,7 +75,7 @@ RANSAC digunakan untuk:
 
 ---
 
-# 🔬 Metodologi Sistem
+## 🔬 Metodologi Sistem
 
 Tahapan sistem panorama:
 
@@ -89,7 +91,7 @@ Tahapan sistem panorama:
 
 ---
 
-# 📦 Library yang Digunakan
+## 📦 Library yang Digunakan
 
 - Python 3.x
 - OpenCV (opencv-contrib-python)
@@ -98,7 +100,7 @@ Tahapan sistem panorama:
 
 ---
 
-# 🖼 Dataset
+## 🖼 Dataset
 
 Dataset yang digunakan merupakan citra pribadi yang diambil menggunakan kamera smartphone dengan overlap antar gambar.
 
@@ -109,7 +111,7 @@ File yang digunakan:
 
 ---
 
-# 📊 Output yang Dihasilkan
+## 📊 Output yang Dihasilkan
 
 Program menghasilkan:
 
@@ -121,7 +123,7 @@ Visualisasi ditampilkan menggunakan Matplotlib.
 
 ---
 
-# ✍️ Author
+## ✍️ Author
 
 Dibuat oleh **Muhammad Rafi Aditya**. </br>
 Merupakan sebuah projek Mata Kuliah Visi Komputer </br>
